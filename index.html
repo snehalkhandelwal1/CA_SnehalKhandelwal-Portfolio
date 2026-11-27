@@ -1,5 +1,5 @@
-<!doctype html><nhtml lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1220"><meta name="description" content="Snehal Khandelwal — CA Finalist exploring finance, transaction advisory and AI."><title>Snehal Khandelwal | Finance × Technology</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"><script src="https://cdn.jsdelivr.net/pyodide/v0.26.4/full/pyodide.js"></script></head><body>
-<div class="progress" id="progress"></div><nav><a class="brand" href="#home"><b>SK</b> SNEHAL KHANDELWAL<span>.</span></a><button id="menu">☰</button><div id="links"><a href="#about">About</a><a href="#experience">Experience</a><a href="#lab">Interactive Lab</a><a href="#skills">Capabilities</a><a class="navcta" href="#contact">Connect ↗</a></div></nav>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1220"><meta name="description" content="Snehal Khandelwal — CA Finalist exploring finance, transaction advisory and AI."><title>Snehal Khandelwal | Finance × Technology</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"><script src="https://cdn.jsdelivr.net/pyodide/v0.26.4/full/pyodide.js"></script></head><body>
+<div class="progress" id="progress"></div><nav><a class="brand" href="#home"><span class="brand-name">SNEHAL KHANDELWAL</span></a><button id="menu">☰</button><div id="links"><a href="#about">About</a><a href="#experience">Experience</a><a href="#lab">Interactive Lab</a><a href="#skills">Capabilities</a><a class="navcta" href="#contact">Connect ↗</a></div></nav>
 <header id="home" class="hero"><div class="hero-copy"><div class="eyebrow">● CA FINALIST · VADODARA, INDIA</div><h1>Finance meets<br><em>intelligent technology.</em></h1><p>I'm Snehal Khandelwal — a finance professional interested in transaction advisory, valuation, corporate restructuring and building smarter workflows with Python, automation and AI.</p><div class="actions"><a class="primary" href="#experience">Explore my work ↘</a><a class="secondary" href="https://www.linkedin.com/in/snehalkhandelwal1" target="_blank" rel="noreferrer">LinkedIn ↗</a></div><div class="micro">TRANSACTION ADVISORY　·　VALUATION　·　FINANCE AUTOMATION</div></div><div class="hero-art"><div class="orbit"></div><div class="terminal"><div class="termhead"><span>● ● ●</span> professional_profile.py <small>● LIVE PROFILE</small></div><pre><i>01</i> profile = {
 <i>02</i>   <b>"focus"</b>: <strong>"Finance × AI"</strong>,
 <i>03</i>   <b>"domain"</b>: <strong>"Transaction Advisory"</strong>,
@@ -30,6 +30,57 @@ print(f"PV of forecast cash flows: ₹{pv_explicit:,.2f} cr")
 print(f"PV of terminal value:     ₹{pv_terminal:,.2f} cr")
 print(f"Illustrative EV:          ₹{enterprise_value:,.2f} cr")</textarea><div class="runrow"><button id="run">▶ Run Python</button><span>Runs in your browser via Pyodide</span></div></div><div class="console"><div>OUTPUT <small>● CONSOLE</small></div><pre id="output">Initialising Python runtime…</pre><footer>Educational illustration only. Not investment advice.</footer></div></div></div>
 <div class="panel" id="n8n"><div class="panelhead"><div><small>WORKFLOW AUTOMATION · CONCEPT DEMO</small><h3>Explore an n8n-style workflow</h3><p>Select a node to understand its role in a sample finance data workflow.</p></div><span>● INTERACTIVE MAP</span></div><div class="flowgrid"><div class="flowcanvas"><button class="node selected" data-node="trigger"><b>◉　Manual Trigger</b><small>Start workflow</small></button><button class="node" data-node="clean"><b>⌁　Normalize Data</b><small>Transform records</small></button><button class="node" data-node="calc"><b>∑　Calculate Metrics</b><small>Financial analysis</small></button><button class="node" data-node="report"><b>▤　Prepare Summary</b><small>Output / report</small></button><small class="canvasnote">SAMPLE WORKFLOW · CLICK A NODE</small></div><div class="nodedetail" id="nodeDetail"><small>NODE 01 · TRIGGER</small><h3>Manual Trigger</h3><p>Starts the sample workflow when a user runs it. In a real n8n workflow, this could be replaced with a scheduled trigger, webhook or connected business application.</p><code>Input → Sample financial records</code><a href="sample-finance-workflow.json" download>Download sample workflow JSON ↗</a></div></div><p class="note">Visual demonstration only. It is not connected to a live n8n instance and does not execute workflows.</p></div>
-<div class="panel" id="sensitivity"><div class="panelhead"><div><small>FINANCIAL ANALYSIS · LIVE CALCULATOR</small><h3>DCF sensitivity explorer</h3><p>Adjust assumptions and see how they influence illustrative enterprise value.</p></div><span>● LIVE CALCULATION</span></div><div class="sensitivity"><div class="sliders"><label>Last forecast-year FCFF <b id="fcffV">₹180 cr</b><input id="fcff" type="range" min="50" max="500" step="5" value="180"></label><label>WACC <b id="waccV">12.0%</b><input id="wacc" type="range" min="7" max="20" step=".5" value="12"></label><label>Terminal growth <b id="growthV">4.0%</b><input id="growth" type="range" min="0" max="6" step=".5" value="4"></label><small>Assumes a simplified five-year FCFF progression.</small></div><div class="result"><small>ILLUSTRATIVE ENTERPRISE VALUE</small><strong id="ev">₹1,672.8 <i>cr</i></strong><div><span>PV explicit period</span><b id="pv1">—</b></div><div><span>PV terminal value</span><b id="pv2">—</b></div><hr><p>Actual valuation requires robust forecasts, adjustments and professional judgement.</p></div></div></div></section>
+<div class="panel" id="sensitivity">
+<div class="panelhead"><div><small>FINANCIAL ANALYSIS · INTERACTIVE MODEL</small><h3>DCF valuation & sensitivity explorer</h3><p>Enter each forecast-year FCFF, WACC and terminal growth. The model recalculates enterprise value and the sensitivity matrix instantly.</p></div><span>● LIVE CALCULATION</span></div>
+<div class="dcf-model">
+  <div class="dcf-builder">
+    <div class="dcf-inputs">
+      <div class="dcf-input-head"><b>Forecast & valuation assumptions</b><button id="resetDCF" type="button">Reset example ↺</button></div>
+      <p class="dcf-section-label">Annual free cash flow to firm (FCFF)</p>
+      <div class="fcff-grid">
+        <label>Year 1 <span>₹ crore</span><input id="fcff1" type="number" step="0.1" value="33.35"></label>
+        <label>Year 2 <span>₹ crore</span><input id="fcff2" type="number" step="0.1" value="37.50"></label>
+        <label>Year 3 <span>₹ crore</span><input id="fcff3" type="number" step="0.1" value="41.65"></label>
+        <label>Year 4 <span>₹ crore</span><input id="fcff4" type="number" step="0.1" value="45.85"></label>
+        <label>Year 5 <span>₹ crore</span><input id="fcff5" type="number" step="0.1" value="50.00"></label>
+      </div>
+      <div class="dcf-rate-grid">
+        <label>WACC <b id="waccV">16.0%</b><input id="wacc" type="range" min="5" max="25" step="0.5" value="16"></label>
+        <label>Terminal growth <b id="growthV">6.0%</b><input id="growth" type="range" min="0" max="10" step="0.5" value="6"></label>
+      </div>
+      <p class="dcf-section-label bridge-label">Enterprise value to equity value bridge (₹ crore)</p>
+      <div class="bridge-inputs">
+        <label>Cash & cash equivalents<input id="cash" type="number" step="0.1" value="0"></label>
+        <label>Non-operating assets<input id="nonOp" type="number" step="0.1" value="0"></label>
+        <label>Total debt<input id="debt" type="number" step="0.1" value="0"></label>
+        <label>Shares outstanding<input id="shares" type="number" min="0" step="0.01" value="0"><small>In crore shares; optional</small></label>
+      </div>
+      <p class="dcf-hint">Assumes year-end FCFF discounting and a stable perpetual growth rate after Year 5. WACC must exceed terminal growth. Negative forecast FCFF is permitted.</p>
+    </div>
+    <div class="dcf-result">
+      <small>ILLUSTRATIVE ENTERPRISE VALUE</small><strong id="ev">— <i>cr</i></strong>
+      <div class="dcf-result-lines">
+        <div><span>PV of explicit FCFF</span><b id="pv1">—</b></div>
+        <div><span>Terminal value at Year 5</span><b id="tvValue">—</b></div>
+        <div><span>PV of terminal value</span><b id="pv2">—</b></div>
+      </div>
+      <div class="dcf-breakdown"><span id="explicitShare"></span><span id="terminalShare"></span></div>
+      <div class="equity-bridge">
+        <div class="bridge-title">Equity value bridge</div>
+        <div><span>Enterprise value</span><b id="bridgeEV">—</b></div>
+        <div><span>Add: Cash & cash equivalents</span><b id="bridgeCash">—</b></div>
+        <div><span>Add: Non-operating assets</span><b id="bridgeNonOp">—</b></div>
+        <div><span>Less: Total debt</span><b id="bridgeDebt">—</b></div>
+        <div class="bridge-total"><span>Implied equity value</span><b id="equityValue">—</b></div>
+        <div id="perShareRow" class="per-share"><span>Implied value per share</span><b id="perShare">Enter shares</b></div>
+      </div>
+      <p id="dcfError" class="dcf-error" aria-live="polite"></p>
+    </div>
+  </div>
+  <div class="cashflow-table-wrap"><h4>Discounted cash flow schedule</h4><div class="table-scroll"><table class="cashflow-table"><thead><tr><th>Year</th><th>FCFF (₹ cr)</th><th>Discount factor</th><th>Present value (₹ cr)</th></tr></thead><tbody id="cashflowRows"></tbody></table></div></div>
+  <div class="sensitivity-matrix-wrap"><div><h4>WACC vs terminal growth sensitivity</h4><p>Enterprise value (₹ crore). The highlighted cell represents the current assumptions.</p></div><div class="matrix-scroll"><table class="sensitivity-matrix" id="sensitivityMatrix"></table></div></div>
+  <p class="dcf-disclaimer">Illustrative educational model, not investment advice or a formal valuation. Actual work requires validating forecasts, normalising cash flows, assessing capital structure and non-operating items, and applying professional judgement. The sensitivity table changes WACC and terminal growth while holding forecast FCFF constant.</p>
+</div>
+</div></section>
 <section id="skills" class="light"><div class="heading"><small>04 / CAPABILITIES</small><h2>Tools, knowledge<br><em>& curiosity.</em></h2></div><div class="skillcards"><article><small>▦</small><h3>Finance & transaction</h3><p>DCF valuation · Financial analysis · IPO / DRHP exposure · Ind AS · Corporate restructuring · Companies Act</p></article><article><small>⌘</small><h3>Automation & code</h3><p>Python · VBA · n8n · AI-assisted workflows · Process automation</p></article><article><small>◫</small><h3>Systems & analytics</h3><p>Advanced Excel · Pivot tables · Dashboards · Tally · Oracle ERP · Power BI</p></article></div><div class="education"><div><small>EDUCATION</small><h3>CA Finalist</h3><p>ICAI · Appeared November 2026 · Results awaited</p></div><div><h3>B.Com</h3><p>2022–2025 · 6.93 CGPA</p></div><div><h3>CA Intermediate</h3><p>November 2023 · 473/800</p></div></div></section>
 <section id="contact" class="contact"><div class="contactbox"><small>05 / CONTACT</small><h2>Let's connect<br><em>and build what's next.</em></h2><p>Interested in transaction advisory, valuation, corporate finance and the practical use of AI in finance. Open to thoughtful conversations and opportunities.</p><div class="actions"><a class="primary" href="mailto:snehalkhandelwal07@gmail.com">Email me ↗</a><a class="secondary" href="https://www.linkedin.com/in/snehalkhandelwal1" target="_blank" rel="noreferrer">LinkedIn ↗</a><a class="secondary" href="https://github.com/snehalkhandelwal1" target="_blank" rel="noreferrer">GitHub ↗</a></div><div class="contactmeta"><span>snehalkhandelwal07@gmail.com</span><span>+91 81281 75724</span><span>Vadodara, India</span></div></div><footer><span>© <span id="year"></span> Snehal Khandelwal</span><span>FINANCE × TECHNOLOGY</span><a href="#home">BACK TO TOP ↑</a></footer></section><script src="script.js"></script></body></html>

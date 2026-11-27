@@ -26,3 +26,9 @@ Responsive single-page portfolio designed for GitHub Pages.
 - Python runs locally in each visitor's browser through Pyodide; it needs an internet connection to load the runtime. Code is not sent to a server.
 - The n8n diagram is an interactive explainer and the JSON is a sample importable workflow. It is not connected to a live n8n instance.
 - The DCF sensitivity calculator is illustrative only, not investment advice or a full valuation model.
+
+
+## Latest update
+- Full-name navigation branding: Snehal Khandelwal.
+- DCF model accepts five annual FCFF inputs, calculates explicit-period PV and Gordon Growth terminal value, includes cash / non-operating asset / debt adjustments to derive equity value, optionally calculates implied value per share, displays a year-wise DCF schedule, and generates a dynamic WACC / terminal-growth sensitivity matrix.
+- The model accepts negative forecast FCFF and validates that WACC exceeds terminal growth.
