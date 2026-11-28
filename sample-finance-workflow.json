@@ -1,0 +1,19 @@
+{
+  "name": "Illustrative Finance Data Processing Workflow",
+  "nodes": [
+    {"parameters": {}, "id": "manual-trigger-demo", "name": "Manual Trigger", "type": "n8n-nodes-base.manualTrigger", "typeVersion": 1, "position": [240, 300]},
+    {"parameters": {"jsCode": "const rows = [{ period: 'Q1', revenue: 120, expenses: 78 }, { period: 'Q2', revenue: 135, expenses: 84 }];\nreturn rows.map(row => ({ json: { period: row.period, revenue: Number(row.revenue), expenses: Number(row.expenses) } }));"}, "id": "normalize-demo", "name": "Normalize Data", "type": "n8n-nodes-base.code", "typeVersion": 2, "position": [460, 300]},
+    {"parameters": {"jsCode": "return items.map(item => ({ json: { ...item.json, profit: item.json.revenue - item.json.expenses, margin: (item.json.revenue - item.json.expenses) / item.json.revenue } }));"}, "id": "metrics-demo", "name": "Calculate Metrics", "type": "n8n-nodes-base.code", "typeVersion": 2, "position": [680, 300]},
+    {"parameters": {"jsCode": "const summary = items.map(({json}) => `${json.period}: revenue ${json.revenue}, profit ${json.profit}, margin ${(json.margin * 100).toFixed(1)}%`);\nreturn [{ json: { summary } }];"}, "id": "summary-demo", "name": "Prepare Summary", "type": "n8n-nodes-base.code", "typeVersion": 2, "position": [900, 300]}
+  ],
+  "connections": {
+    "Manual Trigger": {"main": [[{"node": "Normalize Data", "type": "main", "index": 0}]]},
+    "Normalize Data": {"main": [[{"node": "Calculate Metrics", "type": "main", "index": 0}]]},
+    "Calculate Metrics": {"main": [[{"node": "Prepare Summary", "type": "main", "index": 0}]]}
+  },
+  "active": false,
+  "settings": {"executionOrder": "v1"},
+  "versionId": "demo-version",
+  "meta": {"templateCredsSetupCompleted": false},
+  "tags": []
+}
